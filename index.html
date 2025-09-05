@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krabby Patty Secret Formula 🧽🍔</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background: linear-gradient(to bottom, #87CEFA, #ffffff);
+            text-align: center;
+            color: #333;
+        }
+
+        header {
+            background-color: #FFD700;
+            padding: 20px;
+            font-size: 2.5em;
+            font-weight: bold;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        img {
+            width: 200px;
+            margin: 20px 0;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        button {
+            background-color: #FF4500;
+            color: white;
+            font-size: 1.2em;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            margin: 10px;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            background-color: #FF6347;
+        }
+
+        #formula {
+            display: none;
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #006400;
+        }
+    </style>
+</head>
+<body>
+    <header>Krabby Patty Secret Formula 🧽🍔</header>
+
+    <img src="https://i.imgur.com/3U6hV5p.png" alt="Krabby Patty">
+
+    <p>Do you dare to see the secret formula?</p>
+    <button onclick="revealFormula()">Reveal the Formula</button>
+
+    <div id="formula">
+        <p>🥬 Lettuce</p>
+        <p>🧀 Cheese</p>
+        <p>🍅 Tomato</p>
+        <p>🥒 Pickles</p>
+        <p>🍔 Juicy Patty</p>
+        <p>❤️ A dash of love (the real secret ingredient!)</p>
+    </div>
+
+    <script>
+        function revealFormula() {
+            const formula = document.getElementById('formula');
+            if (formula.style.display === 'none') {
+                formula.style.display = 'block';
+            } else {
+                formula.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
